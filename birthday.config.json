@@ -1,8 +1,8 @@
 {
   "version": 1,
   "title": "A Birthday Surprise",
-  "recipient": "Kunjaa",
-  "sender": "Your bestest friend",
+  "recipient": "Mia",
+  "sender": "Your best friend",
   "speed": 1,
   "volume": 0.45,
   "loop": true,
@@ -59,6 +59,11 @@
       "file": ""
     },
     "finale": {
+      "font": "Fraunces",
+      "size": 100,
+      "file": ""
+    },
+    "cover": {
       "font": "Fraunces",
       "size": 100,
       "file": ""
@@ -163,7 +168,8 @@
       "x": 50,
       "y": 50,
       "crop": true,
-      "heading": "Sunshine"
+      "heading": "Sunshine",
+      "clip": "memory-0.mp4"
     },
     {
       "caption": "The long way home",
@@ -171,7 +177,8 @@
       "x": 50,
       "y": 50,
       "crop": true,
-      "heading": "Golden hour"
+      "heading": "Golden hour",
+      "clip": "memory-1.mp4"
     },
     {
       "caption": "Just one more slice",
@@ -179,7 +186,8 @@
       "x": 50,
       "y": 50,
       "crop": true,
-      "heading": "Sunday picnic"
+      "heading": "Sunday picnic",
+      "clip": "memory-2.mp4"
     },
     {
       "caption": "Under the lights",
@@ -187,7 +195,8 @@
       "x": 50,
       "y": 50,
       "crop": true,
-      "heading": "Summer nights"
+      "heading": "Summer nights",
+      "clip": "memory-3.mp4"
     },
     {
       "heading": "Beach day",
@@ -195,7 +204,8 @@
       "src": "4.webp",
       "x": 50,
       "y": 50,
-      "crop": true
+      "crop": true,
+      "clip": "memory-4.mp4"
     },
     {
       "heading": "By the lake",
@@ -203,7 +213,8 @@
       "src": "5.webp",
       "x": 50,
       "y": 50,
-      "crop": true
+      "crop": true,
+      "clip": "memory-5.mp4"
     },
     {
       "heading": "Rainy days",
@@ -211,7 +222,8 @@
       "src": "6.webp",
       "x": 50,
       "y": 50,
-      "crop": true
+      "crop": true,
+      "clip": "memory-6.mp4"
     },
     {
       "heading": "Make a wish",
@@ -219,7 +231,14 @@
       "src": "7.webp",
       "x": 50,
       "y": 50,
-      "crop": true
+      "crop": true,
+      "clip": "memory-7.mp4"
     }
-  ]
+  ],
+  "cover": {
+    "title": "A Book of Memories",
+    "dedication": "For {name}",
+    "button": "Open book",
+    "color": "#184b40"
+  }
 }
