@@ -1,0 +1,225 @@
+{
+  "version": 1,
+  "title": "A Birthday Surprise",
+  "recipient": "Kunjaa",
+  "sender": "Your bestest friend",
+  "speed": 1,
+  "volume": 0.45,
+  "loop": true,
+  "flowers": true,
+  "autoplay": false,
+  "quality": "Auto",
+  "kitten": "#ef994e",
+  "friend": "#fff1ce",
+  "video": "film.mp4",
+  "music": "",
+  "effect": "",
+  "letterPhoto": "",
+  "mode": "Birthday",
+  "date": "",
+  "time": "",
+  "location": "",
+  "event": "",
+  "dress": "",
+  "notes": "",
+  "fonts": {
+    "heading": {
+      "font": "Fraunces",
+      "size": 100,
+      "file": ""
+    },
+    "birthday": {
+      "font": "Fraunces",
+      "size": 100,
+      "file": ""
+    },
+    "hand": {
+      "font": "Pacifico",
+      "size": 100,
+      "file": ""
+    },
+    "album": {
+      "font": "Caveat",
+      "size": 100,
+      "file": ""
+    },
+    "caption": {
+      "font": "Caveat",
+      "size": 100,
+      "file": ""
+    },
+    "letter": {
+      "font": "Caveat",
+      "size": 100,
+      "file": ""
+    },
+    "button": {
+      "font": "Fraunces",
+      "size": 100,
+      "file": ""
+    },
+    "finale": {
+      "font": "Fraunces",
+      "size": 100,
+      "file": ""
+    }
+  },
+  "scenes": [
+    {
+      "id": 0,
+      "heading": "For {name}",
+      "message": "",
+      "button": "Open your gift",
+      "color": "#df4637",
+      "ink": "#842f2b",
+      "seconds": 9,
+      "enabled": true
+    },
+    {
+      "id": 1,
+      "heading": "Happy Birthday",
+      "message": "The world is brighter with you in it.",
+      "button": "Let’s celebrate",
+      "color": "#124946",
+      "ink": "#fff1cd",
+      "seconds": 9,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "heading": "A little surprise",
+      "message": "",
+      "button": "Open the box",
+      "color": "#707f4a",
+      "ink": "#fff1cd",
+      "seconds": 9,
+      "enabled": true
+    },
+    {
+      "id": 3,
+      "heading": "Beautiful memories",
+      "message": "",
+      "button": "Our scrapbook",
+      "color": "#fbe1cd",
+      "ink": "#842f2b",
+      "seconds": 9,
+      "enabled": true
+    },
+    {
+      "id": 4,
+      "heading": "Our story",
+      "message": "",
+      "button": "Movie night",
+      "color": "#95522e",
+      "ink": "#fff1cd",
+      "seconds": 9,
+      "enabled": true
+    },
+    {
+      "id": 5,
+      "heading": "Movie night",
+      "message": "",
+      "button": "Continue",
+      "color": "#542f24",
+      "ink": "#fff1cd",
+      "seconds": 9,
+      "enabled": true
+    },
+    {
+      "id": 6,
+      "heading": "Special delivery",
+      "message": "",
+      "button": "Open letter",
+      "color": "#a3d7de",
+      "ink": "#842f2b",
+      "seconds": 9,
+      "enabled": true
+    },
+    {
+      "id": 7,
+      "heading": "Dear {name},",
+      "message": "I wish I could wrap up all the times you’ve made me laugh and give them back to you today.\n\nHere’s to more late nights, long walks, and taking the scenic route home. I’m so glad we get to do this together.\n\nWith love,",
+      "button": "One last thing",
+      "color": "#f5c2b3",
+      "ink": "#842f2b",
+      "seconds": 9,
+      "enabled": true
+    },
+    {
+      "id": 8,
+      "heading": "Happy Birthday",
+      "message": "May this year be your sweetest yet.",
+      "button": "Make a wish",
+      "color": "#103738",
+      "ink": "#fff1cd",
+      "seconds": 9,
+      "enabled": true
+    }
+  ],
+  "pages": [
+    {
+      "caption": "My favourite hello",
+      "src": "0.webp",
+      "x": 50,
+      "y": 50,
+      "crop": true,
+      "heading": "Sunshine"
+    },
+    {
+      "caption": "The long way home",
+      "src": "1.webp",
+      "x": 50,
+      "y": 50,
+      "crop": true,
+      "heading": "Golden hour"
+    },
+    {
+      "caption": "Just one more slice",
+      "src": "2.webp",
+      "x": 50,
+      "y": 50,
+      "crop": true,
+      "heading": "Sunday picnic"
+    },
+    {
+      "caption": "Under the lights",
+      "src": "3.webp",
+      "x": 50,
+      "y": 50,
+      "crop": true,
+      "heading": "Summer nights"
+    },
+    {
+      "heading": "Beach day",
+      "caption": "Yours was melting first",
+      "src": "4.webp",
+      "x": 50,
+      "y": 50,
+      "crop": true
+    },
+    {
+      "heading": "By the lake",
+      "caption": "One more lap?",
+      "src": "5.webp",
+      "x": 50,
+      "y": 50,
+      "crop": true
+    },
+    {
+      "heading": "Rainy days",
+      "caption": "Two mugs, one blanket",
+      "src": "6.webp",
+      "x": 50,
+      "y": 50,
+      "crop": true
+    },
+    {
+      "heading": "Make a wish",
+      "caption": "Here’s to another year",
+      "src": "7.webp",
+      "x": 50,
+      "y": 50,
+      "crop": true
+    }
+  ]
+}
