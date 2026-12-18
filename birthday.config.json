@@ -1,8 +1,9 @@
+
 {
   "version": 1,
   "title": "A Birthday Surprise",
-  "recipient": "Mia",
-  "sender": "Your best friend",
+  "recipient": "Kunjaa",
+  "sender": "Vavaa",
   "speed": 1,
   "volume": 0.45,
   "loop": true,
@@ -12,7 +13,7 @@
   "kitten": "#ef994e",
   "friend": "#fff1ce",
   "video": "film.mp4",
-  "music": "",
+  "music": "bgm.mp3",
   "effect": "",
   "letterPhoto": "",
   "mode": "Birthday",
@@ -163,82 +164,90 @@
   ],
   "pages": [
     {
-      "caption": "My favourite hello",
+      "heading": "My Favourite Person",
+      "caption": "A little piece of my happiness.",
       "src": "0.webp",
       "x": 50,
       "y": 50,
       "crop": true,
-      "heading": "Sunshine",
-      "clip": "memory-0.mp4"
+      "clip": "",
+      "note": "Kunjaa, some people come into our lives and quietly become a part of everything. You are that person for me. Looking at this picture makes me realise how lucky I am to have someone with whom I can be completely myself. No matter how much life changes, I hope we never lose these smiles or the beautiful bond behind them."
     },
     {
-      "caption": "The long way home",
+      "heading": "A Heart Full of Love",
+      "caption": "Happiness in its purest form.",
       "src": "1.webp",
       "x": 50,
       "y": 50,
       "crop": true,
-      "heading": "Golden hour",
-      "clip": "memory-1.mp4"
+      "clip": "",
+      "note": "There is something so beautiful about this little moment. The innocent smile, the warmth and the happiness captured here make this picture incredibly special. Kunjaa, I hope life always gives you countless little reasons to smile like this. You deserve all the love, kindness and happiness that this world has to offer."
     },
     {
-      "caption": "Just one more slice",
+      "heading": "Those Golden Days",
+      "caption": "Same uniform, countless memories.",
       "src": "2.webp",
       "x": 50,
       "y": 50,
       "crop": true,
-      "heading": "Sunday picnic",
-      "clip": "memory-2.mp4"
+      "clip": "",
+      "note": "Look at us, Kunjaa! If only we could go back to those days, even just for a little while. Wearing the same uniform, sharing laughter and making memories without realising how precious they would become. We were so busy living those moments that we never thought we would miss them this much someday."
     },
     {
-      "caption": "Under the lights",
+      "heading": "Our Little World",
+      "caption": "Three souls, endless stories.",
       "src": "3.webp",
       "x": 50,
       "y": 50,
       "crop": true,
-      "heading": "Summer nights",
-      "clip": "memory-3.mp4"
+      "clip": "",
+      "note": "Back then, we probably thought it was just another ordinary day together. But now, looking at this picture, I wish we could live those simple moments once more. The random conversations, silly jokes and happiness of simply being together. Kunjaa, growing older makes me realise that those ordinary days were actually some of the extraordinary ones."
     },
     {
-      "heading": "Beach day",
-      "caption": "Yours was melting first",
+      "heading": "Where It All Began",
+      "caption": "Before we knew how fast time flies.",
       "src": "4.webp",
       "x": 50,
       "y": 50,
       "crop": true,
-      "clip": "memory-4.mp4"
+      "clip": "",
+      "note": "Sometimes I wish we could go back to being these little kids, when our biggest worries were homework and school bells. We had no idea how quickly the years would pass or how much life would change. Kunjaa, if those little versions of us could see us today, I wonder how happy they would be to know that our story is still being written."
     },
     {
-      "heading": "By the lake",
-      "caption": "One more lap?",
+      "heading": "Beyond the Distance",
+      "caption": "Distance can never erase us.",
       "src": "5.webp",
       "x": 50,
       "y": 50,
       "crop": true,
-      "clip": "memory-5.mp4"
+      "clip": "",
+      "note": "Airports hold so many emotions that words can never fully explain. Life may take us to different places, introduce us to new people and keep us busy with different dreams. But Kunjaa, no matter where life takes us, you will always have a special place in my heart. Some friendships are simply too precious for distance to change."
     },
     {
-      "heading": "Rainy days",
-      "caption": "Two mugs, one blanket",
+      "heading": "Through Every Chapter",
+      "caption": "Growing older, staying close.",
       "src": "6.webp",
       "x": 50,
       "y": 50,
       "crop": true,
-      "clip": "memory-6.mp4"
+      "clip": "",
+      "note": "From those little school uniforms to dressing up and taking beautiful pictures together, look how far we have come. So much has changed over the years, yet some things still feel exactly the same. Kunjaa, I feel incredibly lucky that you are a part of my story. I hope there are a thousand more chapters waiting for us."
     },
     {
-      "heading": "Make a wish",
-      "caption": "Here’s to another year",
+      "heading": "Not the Last Page",
+      "caption": "Here's to a lifetime of us.",
       "src": "7.webp",
       "x": 50,
       "y": 50,
       "crop": true,
-      "clip": "memory-7.mp4"
+      "clip": "",
+      "note": "If I could ask life for one thing, it would be to let us grow old with the same laughter and silliness we have today. Years from now, I hope we look back at these pictures together and laugh about everything we once were. Happy Birthday, Kunjaaaa! This book may have a last page, but I hope our friendship never does."
     }
   ],
   "cover": {
-    "title": "A Book of Memories",
-    "dedication": "For {name}",
-    "button": "Open book",
+    "title": "The Story of Us",
+    "dedication": "For Kunjaa, with all my heart.",
+    "button": "Relive our memories",
     "color": "#184b40"
   }
 }
